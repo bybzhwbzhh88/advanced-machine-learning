@@ -2,7 +2,7 @@
 
 [返回说明](./README.md) · [下载全套 ZIP](https://github.com/bybzhwbzhh88/advanced-machine-learning/archive/refs/heads/main.zip)
 
-点节号下载单节 HTML。如果浏览器显示源代码，可右键链接选择「链接另存为」，保留文件名的 .html 后缀。
+在电脑上右键点击节号，选择「链接另存为」。在手机上长按节号下载。直接点开可能显示源码，保存为 .html 文件后用浏览器打开即可听读。
 
 ## 01　开课与大模型演进
 
